@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Hasanuddin Salim – Portfolio Web Developer & UI/UX</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portofolio Hasanuddin Salim, mahasiswa Semester III AMIK ITMI Medan asal Tanjung Leidong. Pembuatan website responsif, desain UI/UX, dan frontend interaktif.">
+
+<!-- Meta Tag Open Graph & Social Media Preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hasanuddin Salim Portfolio">
+<meta property="og:title" content="Hasanuddin Salim – Portfolio Web Developer & Desainer UI/UX">
+<meta property="og:description" content="Mahasiswa IT AMIK ITMI Medan yang merancang website responsif, aplikasi web, dan antarmuka UI/UX modern.">
+<!-- GANTI "DOMAIN-ANDA" dengan alamat website setelah di-upload (contoh: https://namaanda.netlify.app). Alamat harus lengkap agar pratinjau saat dibagikan tampil. -->
+<meta property="og:image" content="https://DOMAIN-ANDA/assets/foto-profil.webp">
+<!-- <link rel="canonical" href="https://DOMAIN-ANDA/"> -->
+<!-- <meta property="og:url" content="https://DOMAIN-ANDA/"> -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hasanuddin Salim – Portfolio Web Developer & Desainer UI/UX">
+<meta name="twitter:description" content="Lihat studi kasus proyek web dan UI/UX oleh Hasanuddin Salim.">
+<meta name="twitter:image" content="https://DOMAIN-ANDA/assets/foto-profil.webp">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0B1220">
+
+<!-- Favicon Kustom Inisial HS -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232563EB'/%3E%3Cstop offset='1' stop-color='%2306B6D4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='28' fill='%23fff'%3EHS%3C/text%3E%3C/svg%3E">
+
+<link rel="preload" href="assets/fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/foto-profil.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<noscript><link rel="stylesheet" href="noscript.css"></noscript>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">Lewati ke konten utama</a>
+<header>
+  <div class="wrap">
+    <nav aria-label="Navigasi utama">
+      <a class="logo" href="#home"><i>HS</i><span>Hasanuddin</span></a>
+      <div class="right">
+        <a class="btn p navcta" href="#contact" data-i18n="navCta">Hubungi saya</a>
+        <button type="button" class="lang-btn" id="lang-toggle" aria-label="Ganti bahasa ke Inggris" title="Switch Language (ID / EN)">EN</button>
+        <button type="button" class="theme" title="Ganti tema terang/gelap" id="theme" aria-label="Ganti tema terang atau gelap">
+          <svg id="theme-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </button>
+        <ul class="menu" id="menu">
+          <li><a href="#home" data-p="home" class="on" data-i18n="navHome">Home</a></li>
+          <li><a href="#about" data-p="about" data-i18n="navAbout">About</a></li>
+          <li><a href="#services" data-p="services" data-i18n="navServices">Services</a></li>
+          <li><a href="#gallery" data-p="gallery" data-i18n="navGallery">Gallery</a></li>
+          <li><a href="#contact" data-p="contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- 1. HOME -->
+  <section class="page hero-sec" id="home">
+    <div class="hero">
+      <span class="hero-blob hb1" aria-hidden="true"></span>
+      <span class="hero-blob hb2" aria-hidden="true"></span>
+      <span class="hero-blob hb3" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="hero-text">
+          <p class="hi" data-i18n="heroHi">Halo, saya</p>
+          <h1><span>Hasanuddin</span><span>Salim</span></h1>
+          <div class="badges">
+            <span class="badge" data-i18n="heroCampus">Mahasiswa AMIK ITMI Medan</span>
+            <span class="badge status"><i class="dot"></i><span data-i18n="heroStatus">Tersedia untuk proyek &amp; magang</span></span>
+          </div>
+          <p class="role-line">Web Designer &amp; Frontend Developer</p>
+          <p class="lead" data-i18n="heroLead">Saya merancang dan membangun website responsif dengan antarmuka bersih serta cepat diakses di ponsel maupun desktop. Fokus utama saya adalah mengubah ide menjadi produk web yang fungsional dan mudah digunakan.</p>
+          <div class="cta">
+            <a class="btn p" href="#gallery" data-i18n="ctaWork">Lihat Studi Kasus</a>
+            <button type="button" class="btn s" id="open-cv" data-i18n="ctaCv">Pratinjau CV</button>
+            <button type="button" class="btn s quick-copy" data-copy="leidonghasansalim@gmail.com" data-i18n="ctaCopy">Salin Email</button>
+          </div>
+        </div>
+        <div class="photo">
+          <img id="heroimg" src="assets/foto-profil.webp" alt="Foto profil Hasanuddin Salim" width="350" height="350" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT -->
+  <section class="page" id="about">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="about-title" data-i18n="aboutTitle">Tentang saya</h2>
+        <p class="lead" data-i18n="aboutLead">Mahasiswa Semester III yang sedang membangun dasar kuat di pemrograman web dan desain antarmuka.</p>
+      </div>
+      <div class="tech-strip" id="tech-strip">
+        <p class="tech-label" data-i18n="techLabel">Teknologi yang saya pakai</p>
+        <ul class="tech-list">
+          <li class="tech"><i class="tech-ico" aria-hidden="true">HTML</i><span>HTML5</span></li>
+          <li class="tech"><i class="tech-ico" aria-hidden="true">CSS</i><span>CSS3</span></li>
+          <li class="tech"><i class="tech-ico" aria-hidden="true">JS</i><span>JavaScript</span></li>
+          <li class="tech"><i class="tech-ico" aria-hidden="true">Git</i><span>Git &amp; GitHub</span></li>
+          <li class="tech"><i class="tech-ico" aria-hidden="true">RWD</i><span>Responsive Design</span></li>
+          <li class="tech"><i class="tech-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></i><span>APK Builder</span></li>
+        </ul>
+      </div>
+      <div class="about-tabs" id="about-tabs" role="tablist" aria-labelledby="about-title">
+        <button type="button" role="tab" id="tab-bio" aria-controls="panel-bio" aria-selected="true" data-i18n="tabBio">Biodata</button>
+        <button type="button" role="tab" id="tab-skills" aria-controls="panel-skills" aria-selected="false" tabindex="-1" data-i18n="tabSkills">Keahlian</button>
+        <button type="button" role="tab" id="tab-time" aria-controls="panel-time" aria-selected="false" tabindex="-1" data-i18n="tabTimeline">Linimasa</button>
+      </div>
+
+      <div class="about-panels">
+        <div class="card bio about-panel on" id="panel-bio" role="tabpanel" aria-labelledby="tab-bio">
+          <h3 data-i18n="bioTitle">Biodata &amp; Pendidikan</h3>
+          <dl>
+            <dt data-i18n="lblName">Nama</dt><dd>Hasanuddin Salim</dd>
+            <dt data-i18n="lblOrigin">Asal</dt><dd data-i18n="valOrigin">Tanjung Leidong, Sumatera Utara</dd>
+            <dt data-i18n="lblCampus">Kampus</dt><dd>AMIK ITMI Medan</dd>
+            <dt data-i18n="lblStatus">Status</dt><dd data-i18n="valStatus">Mahasiswa Semester III</dd>
+          </dl>
+          <p class="bio-desc" data-i18n="bioDesc">Di kampus saya mempelajari dasar pemrograman, desain web, dan pengelolaan data, lalu mempraktikkannya langsung melalui proyek website fungsional.</p>
+        </div>
+
+        <div class="card about-panel" id="panel-skills" role="tabpanel" aria-labelledby="tab-skills">
+          <h3 data-i18n="skillsTitle">Keahlian &amp; Teknologi</h3>
+          <p class="sub-note" data-i18n="skillsNote">Teknologi dan alat yang sedang saya pelajari dan gunakan di proyek:</p>
+          <div class="chips">
+            <span class="chip-pro" data-i18n="chipHtml">HTML5 Semantik</span>
+            <span class="chip-pro">CSS3 &amp; Flexbox/Grid</span>
+            <span class="chip-pro">Responsive Web Design</span>
+            <span>JavaScript (ES6+)</span>
+            <span>DOM Manipulation</span>
+            <span>Git &amp; GitHub</span>
+            <span>APK Builder (Android)</span>
+          </div>
+        </div>
+
+        <div class="card about-panel" id="panel-time" role="tabpanel" aria-labelledby="tab-time">
+          <h3 data-i18n="tlTitle">Linimasa</h3>
+          <ol class="tl">
+            <li>
+              <b>AMIK ITMI Medan</b>
+              <span data-i18n="tl1">Menempuh pendidikan di bidang komputer dan teknologi informasi.</span>
+            </li>
+            <li>
+              <b data-i18n="tl2Head">Semester III</b>
+              <span data-i18n="tl2">Merancang dan membangun proyek website FreshMart, LookNovel, dan Trois.Co.</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI: hanya tampil jika ada testimoni dengan izin tertulis (lihat script.js, bagian testimonials) -->
+  <section class="page" id="testimonials" hidden aria-labelledby="testi-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="testi-title" data-i18n="tstTitle">Testimoni</h2>
+        <p class="lead" data-i18n="tstLead">Kesan dari dosen dan rekan kerja sama, ditampilkan atas izin tertulis pemberinya.</p>
+      </div>
+      <div class="tst-grid" id="testi-grid"></div>
+    </div>
+  </section>
+
+  <!-- 3. SERVICES -->
+  <section class="page alt-bg" id="services">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-i18n="srvTitle">Layanan yang saya tawarkan</h2>
+        <p class="lead" data-i18n="srvLead">Kemampuan yang saya latih lewat kuliah dan proyek website.</p>
+      </div>
+            <div class="grid g2">
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <h3 data-i18n="s1Title">Website responsif</h3>
+          <p data-i18n="s1Desc">Website yang tampil rapi di ponsel, tablet, dan komputer, dengan kode bersih dan cepat dimuat.</p>
+          <a class="ask" href="#contact" data-s-id="Tanya layanan: Website responsif" data-s-en="Service inquiry: Responsive Website" data-i18n="askSrv">Tanya layanan ini →</a>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7-3-3-7 7-1 4zM15 6l3 3M3 21h6"/></svg></div>
+          <h3 data-i18n="s2Title">Desain antarmuka (UI/UX)</h3>
+          <p data-i18n="s2Desc">Tata letak, warna, dan alur halaman yang membuat pengunjung langsung paham harus klik apa.</p>
+          <a class="ask" href="#contact" data-s-id="Tanya layanan: Desain antarmuka (UI/UX)" data-s-en="Service inquiry: UI/UX Interface Design" data-i18n="askSrv">Tanya layanan ini →</a>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+          <h3 data-i18n="s3Title">Frontend interaktif</h3>
+          <p data-i18n="s3Desc">Fitur JavaScript seperti filter, pratinjau gambar, dan validasi formulir agar website terasa hidup.</p>
+          <a class="ask" href="#contact" data-s-id="Tanya layanan: Frontend interaktif" data-s-en="Service inquiry: Interactive Frontend" data-i18n="askSrv">Tanya layanan ini →</a>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8zM14 2v6h6M8 13h8M8 17h8"/></svg></div>
+          <h3 data-i18n="s4Title">Website profil</h3>
+          <p data-i18n="s4Desc">Portofolio atau profil organisasi yang memperkenalkan siapa Anda dengan jelas dan profesional.</p>
+          <a class="ask" href="#contact" data-s-id="Tanya layanan: Website profil" data-s-en="Service inquiry: Profile Website" data-i18n="askSrv">Tanya layanan ini →</a>
+        </article>
+      </div>
+      <!-- ESTIMATOR KEBUTUHAN & WAKTU PENGERJAAN WEBSITE -->
+        <div class="card est-box" id="estimator">
+          <div class="est-head">
+            <span class="testi-role-badge" data-i18n="estBadge">Estimasi Waktu</span>
+            <h3 data-i18n="estTitle">Estimasi Waktu Pengerjaan Website</h3>
+            <p data-i18n="estLead">Centang fitur yang Anda butuhkan untuk melihat perkiraan durasi pengerjaan. Biaya dibahas langsung setelah Anda mengirim permintaan penawaran.</p>
+          </div>
+
+          <div class="est-grid">
+            <!-- Pilihan Paket & Fitur -->
+            <div class="est-options" id="est-options" role="group" aria-label="Pilih kebutuhan website">
+              <label class="est-opt">
+                <input type="checkbox" value="Landing Page (1 Halaman)" data-days="3" checked>
+                <span class="est-opt-info">
+                  <strong data-i18n="optLanding">Landing Page (1 Halaman)</strong>
+                  <small data-i18n="optLandingDesc">Cocok untuk profil singkat, promosi produk, atau acara (+3 hari)</small>
+                </span>
+              </label>
+
+              <label class="est-opt">
+                <input type="checkbox" value="Multi-Halaman (3–5 Halaman)" data-days="5">
+                <span class="est-opt-info">
+                  <strong data-i18n="optMulti">Multi-Halaman (3–5 Halaman)</strong>
+                  <small data-i18n="optMultiDesc">Beranda, Tentang, Layanan, Galeri, dan Kontak lengkap (+5 hari)</small>
+                </span>
+              </label>
+
+              <label class="est-opt">
+                <input type="checkbox" value="Desain Antarmuka UI/UX Kustom" data-days="3">
+                <span class="est-opt-info">
+                  <strong data-i18n="optUiux">Desain Antarmuka UI/UX Kustom</strong>
+                  <small data-i18n="optUiuxDesc">Tata letak modern, pemilihan warna, dan tampilan responsif HP/Desktop (+3 hari)</small>
+                </span>
+              </label>
+
+              <label class="est-opt">
+                <input type="checkbox" value="Integrasi WhatsApp & Formulir" data-days="1" checked>
+                <span class="est-opt-info">
+                  <strong data-i18n="optWa">Integrasi WhatsApp &amp; Formulir</strong>
+                  <small data-i18n="optWaDesc">Tombol chat cepat, validasi form, dan tautan media sosial (+1 hari)</small>
+                </span>
+              </label>
+
+              <label class="est-opt">
+                <input type="checkbox" value="Galeri Katalog / Dokumentasi" data-days="2">
+                <span class="est-opt-info">
+                  <strong data-i18n="optGal">Galeri Katalog / Dokumentasi</strong>
+                  <small data-i18n="optGalDesc">Filter kategori, pratinjau lightbox, dan tampilan portofolio (+2 hari)</small>
+                </span>
+              </label>
+            </div>
+
+            <!-- Panel Hasil Ringkasan -->
+            <div class="est-summary">
+              <div class="est-stat">
+                <span data-i18n="estTimeLabel">Estimasi Waktu Pengerjaan</span>
+                <strong id="est-days">4 – 6 Hari Kerja</strong>
+              </div>
+              <p class="est-note" id="est-selected-list">Fitur terpilih: Landing Page (1 Halaman), Integrasi WhatsApp &amp; Formulir</p>
+              <a href="#contact" class="btn p est-apply" id="est-apply-btn" data-i18n="estApplyBtn">Minta Penawaran →</a>
+              <p class="est-disclaimer"><span data-i18n="estDisclaimer">Estimasi waktu di atas hanyalah perkiraan awal, bukan penawaran atau kontrak yang mengikat. Biaya, ruang lingkup, jumlah revisi, jadwal pembayaran, dan kepemilikan hasil kerja dibahas dan disepakati tertulis sebelum pekerjaan dimulai.</span> <a href="privasi.html#syarat" data-i18n="estTermsLink">Baca syarat selengkapnya</a></p>
+            </div>
+          </div>
+        </div>
+
+      <div class="proc" id="process">
+        <h3 data-i18n="procTitle">Proses Kerja</h3>
+        <p class="sub-note" data-i18n="procLead">Alur kerja yang saya tawarkan, agar kesepakatan jelas sejak awal.</p>
+        <ol class="proc-list">
+          <li class="card"><span class="proc-n" aria-hidden="true">1</span><h4 data-i18n="p1T">Konsultasi</h4><p data-i18n="p1D">Anda menceritakan kebutuhan lewat formulir, email, atau WhatsApp. Kita menyamakan tujuan dan ruang lingkup.</p></li>
+          <li class="card"><span class="proc-n" aria-hidden="true">2</span><h4 data-i18n="p2T">Kesepakatan tertulis</h4><p data-i18n="p2D">Biaya, jumlah revisi, jadwal pembayaran, dan kepemilikan hasil kerja disepakati tertulis sebelum pekerjaan dimulai.</p></li>
+          <li class="card"><span class="proc-n" aria-hidden="true">3</span><h4 data-i18n="p3T">Desain &amp; pengembangan</h4><p data-i18n="p3D">Saya membuat rancangan tampilan lalu membangunnya secara responsif, dengan kabar perkembangan berkala.</p></li>
+          <li class="card"><span class="proc-n" aria-hidden="true">4</span><h4 data-i18n="p4T">Serah terima</h4><p data-i18n="p4D">Website diuji di ponsel dan komputer, direvisi sesuai kesepakatan, lalu file diserahkan kepada Anda.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+<!-- 4. GALLERY & PORTFOLIO -->
+    <section class="page" id="gallery">
+      <div class="wrap">
+        <div class="head">
+          <h2 data-i18n="galTitle">Portofolio &amp; Studi Kasus Proyek</h2>
+          <p data-i18n="galLead">Saring karya berdasarkan kategori, lalu ketuk kartu untuk membaca studi kasus lengkap.</p>
+        </div>
+
+        <div class="filters" id="filters" role="group" aria-label="Filter kategori proyek">
+          <button type="button" class="on" data-f="all" data-i18n="fAll">Semua (4)</button>
+          <button type="button" data-f="web">Web Design (2)</button>
+          <button type="button" data-f="mobile">Mobile App UI (1)</button>
+          <button type="button" data-f="kampus" data-i18n="fDoc">Dokumentasi (1)</button>
+        </div>
+
+        <div class="grid gal" id="gal"></div>
+        <noscript>
+          <div class="card ns-box">
+            <h3>Proyek (tanpa JavaScript)</h3>
+            <p>Galeri interaktif membutuhkan JavaScript. Berikut daftar proyek latihan/studi kasus yang bisa dibuka langsung:</p>
+            <ul>
+              <li><a href="https://freshmart-1.netlify.app" rel="noopener">FreshMart – aplikasi belanja sembako (Mobile App UI)</a></li>
+              <li><a href="https://looknovel.netlify.app" rel="noopener">LookNovel – platform baca cerita digital</a></li>
+              <li><a href="https://troisco.netlify.app" rel="noopener">Trois.Co – website kopi botolan &amp; minuman</a></li>
+            </ul>
+          </div>
+        </noscript>
+      </div>
+
+      <!-- Lightbox Case Study, Album Galeri & Live Interactive Demo Modal -->
+      <div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbt">
+        <button type="button" class="x" id="lbx" aria-label="Tutup pratinjau">×</button>
+        <figure id="lb-card">
+          <span class="sheet-grip" id="sheet-grip" aria-hidden="true"></span>
+          <!-- Toolbar Mode Live Demo -->
+          <div class="demo-bar" id="demo-bar" hidden>
+            <div class="demo-devices" role="group" aria-label="Pilih ukuran layar pratinjau">
+              <button type="button" class="dev-btn on" data-dev="desktop">Desktop (100%)</button>
+              <button type="button" class="dev-btn" data-dev="mobile">Mobile (375px)</button>
+            </div>
+            <button type="button" class="dev-close" id="demo-exit">← Kembali ke Gambar</button>
+          </div>
+
+          <div class="lb-media" id="lb-media">
+            <img id="lbi" alt="" decoding="async">
+            <div class="demo-stage" id="demo-stage" hidden>
+              <iframe id="lb-demo-frame" title="Pratinjau Interaktif Proyek" loading="lazy"></iframe>
+            </div>
+            <span class="lb-counter" id="lb-counter" hidden>1 / 7</span>
+          </div>
+
+          <!-- Bar Thumbnail Mini untuk Album Foto -->
+          <div class="lb-thumbs" id="lb-thumbs" hidden></div>
+
+          <div class="lb-controls">
+            <button type="button" class="nv pv" id="lbp" data-i18n="lbPrev">‹ Sebelumnya</button>
+            <span class="swipe-hint" data-i18n="lbSwipe">Geser gambar</span>
+            <button type="button" class="nv nx" id="lbn" data-i18n="lbNext">Berikutnya ›</button>
+          </div>
+
+          <figcaption>
+            <span class="lb-cat" id="lbc"></span>
+            <span class="lb-status" id="lbs" hidden></span>
+            <h3 id="lbt"></h3>
+            <p id="lbd" class="lb-summary"></p>
+
+            <div class="case-grid" id="case-grid">
+              <dl class="case-meta">
+                <div><dt data-i18n="csRole">Peran</dt><dd id="cs-role"></dd></div>
+                <div><dt data-i18n="csTech">Teknologi</dt><dd id="cs-tech"></dd></div>
+              </dl>
+              <ol class="case-flow">
+                <li>
+                  <span class="step-no" aria-hidden="true">1</span>
+                  <div><strong data-i18n="csProblem">Masalah</strong><p id="cs-problem"></p></div>
+                </li>
+                <li>
+                  <span class="step-no" aria-hidden="true">2</span>
+                  <div><strong data-i18n="csSolution">Solusi yang saya buat</strong><p id="cs-solution"></p></div>
+                </li>
+                <li>
+                  <span class="step-no" aria-hidden="true">3</span>
+                  <div><strong data-i18n="csResult">Hasil</strong><p id="cs-result"></p></div>
+                </li>
+              </ol>
+            </div>
+
+            <div class="study" id="study" hidden>
+              <div class="study-sec" id="study-decisions" hidden>
+                <strong data-i18n="stDecisions">Keputusan desain</strong>
+                <ul id="study-decisions-list"></ul>
+              </div>
+              <div class="study-sec" id="study-challenges" hidden>
+                <strong data-i18n="stChallenges">Kendala &amp; solusi</strong>
+                <ul id="study-challenges-list"></ul>
+              </div>
+              <div class="study-sec" id="study-compare" hidden>
+                <strong data-i18n="stCompare">Sebelum &amp; sesudah</strong>
+                <div class="cmp" id="cmp">
+                  <img id="cmp-after" alt="" decoding="async">
+                  <div class="cmp-before"><img id="cmp-before" alt="" decoding="async"></div>
+                  <span class="cmp-line" aria-hidden="true"></span>
+                </div>
+                <input type="range" id="cmp-range" min="0" max="100" value="50" aria-label="Geser untuk membandingkan gambar sebelum dan sesudah">
+                <div class="cmp-labels"><span data-i18n="stBefore">Sebelum</span><span data-i18n="stAfter">Sesudah</span></div>
+              </div>
+            </div>
+
+            <div class="lb-actions">
+              <button type="button" id="lb-demo-btn" class="btn s" hidden>Coba Demo Interaktif</button>
+              <a id="lb-repo" class="btn s" target="_blank" rel="noopener" hidden>Lihat Kode di GitHub →</a>
+              <a id="lbl" class="btn p lb-visit" target="_blank" rel="noopener" hidden data-i18n="lbVisit">Kunjungi Website Proyek →</a>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+      <!-- SERTIFIKAT & PENCAPAIAN AKADEMIK -->
+    <section class="page" id="certificates">
+      <div class="wrap">
+        <div class="head">
+          <h2 data-i18n="certTitle">Sertifikat &amp; Pencapaian Akademik</h2>
+          <p data-i18n="certLead">Dokumentasi sertifikat seminar, pelatihan pengembangan soft skill, dan pencapaian akademik di luar jam perkuliahan.</p>
+        </div>
+
+        <div class="cert-groups" id="cert-grid"></div>
+        <noscript><p class="ns-note"><a href="assets/sertifikat-public-speaking-etc.pdf" rel="noopener">Buka sertifikat Webinar Nasional Public Speaking (PDF)</a><br><a href="assets/sertifikat-english-amik-itmi.pdf" rel="noopener">Buka sertifikat seminar English AMIK ITMI (PDF)</a></p></noscript>
+      </div>
+
+      <!-- Modal Pratinjau Sertifikat (PDF / Gambar) -->
+      <div class="lb" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-m-title">
+        <button type="button" class="x" id="cert-m-close" aria-label="Tutup sertifikat">×</button>
+        <figure class="cert-modal-box">
+          <div class="cert-viewer-wrap">
+            <iframe id="cert-pdf-frame" title="Pratinjau Dokumen Sertifikat" hidden></iframe>
+            <p class="pdf-fallback" id="cert-pdf-fallback" data-i18n="pdfNoPreview" hidden>Browser HP tidak bisa menampilkan PDF langsung. Gunakan tombol di bawah untuk membuka atau mengunduh.</p>
+            <img id="cert-img-frame" alt="" decoding="async" hidden>
+          </div>
+          <figcaption>
+            <span class="lb-cat" id="cert-m-issuer"></span>
+            <h3 id="cert-m-title"></h3>
+            <p id="cert-m-desc" class="lb-summary"></p>
+            <div class="lb-actions">
+              <a id="cert-m-download" class="btn p" target="_blank" rel="noopener" data-i18n="certOpenFull">Buka Dokumen Penuh →</a>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+  <!-- 5. CONTACT -->
+  <section class="page alt-bg" id="contact">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-i18n="cntTitle">Hubungi saya</h2>
+        <p class="lead" data-i18n="cntLead">Ada proyek atau pertanyaan? Isi formulir ini atau gunakan tombol kontak cepat untuk terhubung langsung.</p>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <h3 data-i18n="infoTitle">Informasi kontak</h3>
+          <ul class="info">
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+              <div><small data-i18n="lblOrigin">Asal</small><span class="info-val">Tanjung Leidong</span></div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10l9-6 9 6-9 6zM7 12.5V17c0 1 2.5 3 5 3s5-2 5-3v-4.5"/></svg></span>
+              <div><small data-i18n="lblCampus">Kampus</small><span class="info-val">AMIK ITMI Medan</span></div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+              <div class="email-row">
+                <div>
+                  <small>Email</small>
+                  <a class="touch-link" href="mailto:leidonghasansalim@gmail.com" id="email-text">leidonghasansalim@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn quick-copy" data-copy="leidonghasansalim@gmail.com" data-i18n="ctaCopy">Salin Email</button>
+              </div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 00-.9-2.6c3-.3 6.2-1.5 6.2-6.7a5.2 5.2 0 00-1.4-3.6 4.8 4.8 0 00-.1-3.6s-1.1-.3-3.7 1.4a12.8 12.8 0 00-6.7 0C6.7 2.4 5.6 2.7 5.6 2.7a4.8 4.8 0 00-.1 3.6A5.2 5.2 0 004.1 9.9c0 5.2 3.2 6.4 6.2 6.7A3.4 3.4 0 009.4 19.1V22"/></svg></span>
+              <div><small>GitHub</small><a class="touch-link" href="https://github.com/leidonghasansalim-byte" target="_blank" rel="noopener">github.com/leidonghasansalim-byte</a></div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></span>
+              <div><small>WhatsApp</small><a class="touch-link" href="https://wa.me/6285213750235" target="_blank" rel="noopener">0852-1375-0235</a></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <noscript><p class="ns-note">Formulir membutuhkan JavaScript. Hubungi langsung lewat email <a href="mailto:leidonghasansalim@gmail.com">leidonghasansalim@gmail.com</a>.</p></noscript>
+          <form id="form" novalidate>
+            <div class="f"><label for="nm" data-i18n="fName">Nama</label><input id="nm" autocomplete="name" placeholder="Nama lengkap Anda"><span class="err" id="e-nm"></span></div>
+            <div class="f"><label for="em">Email</label><input id="em" type="email" autocomplete="email" placeholder="nama@email.com"><span class="err" id="e-em"></span></div>
+            <div class="f"><label for="sb" data-i18n="fSubj">Subjek</label><input id="sb" placeholder="Contoh: Pembuatan Website Profil"><span class="err" id="e-sb"></span></div>
+            <div class="f"><label for="ms" data-i18n="fMsg">Pesan</label><textarea id="ms" placeholder="Tuliskan detail kebutuhan atau pertanyaan Anda..."></textarea><span class="err" id="e-ms"></span></div>
+            <div class="f consent"><label class="consent-row" for="cs"><input type="checkbox" id="cs"><span data-i18n="fConsent">Saya setuju data pada formulir ini dipakai untuk membuka percakapan WhatsApp atau menyusun email kepada Hasanuddin Salim.</span></label><span class="err" id="e-cs"></span></div>
+            <div class="form-actions">
+              <button class="btn p full-btn" type="submit" data-i18n="fSubmit">Kirim lewat WhatsApp</button>
+              <button class="btn s full-btn" type="button" id="send-mail" data-i18n="fMail">Kirim lewat Email</button>
+            </div>
+            <p class="form-note"><span data-i18n="formNote">Data yang Anda isi hanya dipakai untuk membuka percakapan WhatsApp atau menyusun email di perangkat Anda, dan tidak disimpan di website ini.</span> <a href="privasi.html" data-i18n="legalPrivacy">Kebijakan Privasi</a></p>
+            <div class="ok" id="ok" role="status" data-i18n="fOk">Pesan siap dikirim. WhatsApp akan terbuka, silakan tekan tombol kirim.</div>
+          </form>
+        </div>
+      </div>
+
+      <div class="card verify-card" id="verify">
+        <div class="verify-body">
+          <div class="verify-text">
+            <h3 data-i18n="verTitle">Verifikasi Identitas</h3>
+            <p data-i18n="verLead">Pastikan Anda berhubungan dengan pihak yang benar. Berikut kanal resmi saya.</p>
+            <ul class="verify-list" id="verify-list"></ul>
+            <p class="sub-note" id="verify-site" hidden></p>
+          </div>
+          <figure class="verify-qr" id="verify-qr" hidden>
+            <img id="verify-qr-img" alt="" width="148" height="148">
+            <figcaption data-i18n="verQrCap">Pindai untuk membuka website resmi ini</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Modal Pratinjau CV -->
+<div class="lb" id="cv-modal" role="dialog" aria-modal="true" aria-labelledby="cv-title">
+  <button type="button" class="x" id="cv-close" aria-label="Tutup pratinjau CV">×</button>
+  <div class="cv-box">
+    <div class="cv-head">
+      <h3 id="cv-title">Curriculum Vitae – Hasanuddin Salim</h3>
+      <p data-i18n="cvSub">Pratinjau dokumen PDF (Ukuran ±78 KB)</p>
+    </div>
+    <iframe data-src="assets/cv-hasanuddin-salim.pdf" title="Pratinjau CV Hasanuddin Salim" class="cv-frame"></iframe>
+    <p class="pdf-fallback" id="cv-fallback" data-i18n="pdfNoPreview" hidden>Browser HP tidak bisa menampilkan PDF langsung. Gunakan tombol di bawah untuk membuka atau mengunduh.</p>
+    <div class="cv-actions">
+      <a class="btn p" href="assets/cv-hasanuddin-salim.pdf" target="_blank" rel="noopener" data-i18n="cvFull">Buka Layar Penuh</a>
+      <a class="btn d" href="assets/cv-hasanuddin-salim.pdf" download="CV-Hasanuddin-Salim.pdf" data-i18n="cvDown">Unduh PDF</a>
+    </div>
+  </div>
+</div>
+
+<!-- Toast Notifikasi -->
+<div class="toast" id="toast" role="status" aria-live="polite">Alamat email disalin!</div>
+
+<!-- Navigasi bawah (hanya tampil di layar kecil) -->
+<nav class="bottom-nav" id="bottom-nav" aria-label="Navigasi cepat">
+  <a href="#home" data-p="home" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span data-i18n="navHome">Home</span></a>
+  <a href="#about" data-p="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span data-i18n="navAbout">About</span></a>
+  <a href="#services" data-p="services"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2"/><path d="M3 13h18"/></svg><span data-i18n="navServices">Services</span></a>
+  <a href="#gallery" data-p="gallery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span data-i18n="navGallery">Gallery</span></a>
+  <a href="#contact" data-p="contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-i18n="navContact">Contact</span></a>
+</nav>
+
+<!-- Aksi cepat terpadu -->
+<div class="quick-contact" id="quick-contact">
+  <div class="quick-menu" id="quick-menu" hidden>
+    <a class="quick-item" id="wa-fab" href="https://wa.me/6285213750235" target="_blank" rel="noopener">
+      <span class="quick-icon" aria-hidden="true">◉</span><span>WhatsApp</span>
+    </a>
+    <a class="quick-item" href="mailto:leidonghasansalim@gmail.com">
+      <span class="quick-icon" aria-hidden="true">✉</span><span>Email</span>
+    </a>
+    <a class="quick-item" href="assets/cv-hasanuddin-salim.pdf" download="CV-Hasanuddin-Salim.pdf">
+      <span class="quick-icon" aria-hidden="true">↓</span><span>Unduh CV</span>
+    </a>
+    <button class="quick-item" type="button" id="top">
+      <span class="quick-icon" aria-hidden="true">↑</span><span>Kembali ke atas</span>
+    </button>
+  </div>
+  <button class="quick-toggle" id="quick-toggle" type="button" aria-expanded="false" aria-controls="quick-menu">
+    <span class="quick-toggle-icon" aria-hidden="true">＋</span>
+    <span class="quick-toggle-label">Hubungi</span>
+  </button>
+</div>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Hasanuddin Salim – <span data-i18n="footerRole">Mahasiswa AMIK ITMI Medan. Semua hak dilindungi.</span></div>
+  <nav class="legal-links" aria-label="Informasi hukum">
+    <a href="privasi.html" data-i18n="legalPrivacy">Kebijakan Privasi</a>
+    <a href="privasi.html#syarat" data-i18n="legalTerms">Syarat &amp; Disclaimer</a>
+    <a href="privasi.html#atribusi" data-i18n="legalCredits">Atribusi &amp; Lisensi</a>
+    <a href="tentang-website.html" data-i18n="legalAbout">Tentang Website</a>
+  </nav>
+</footer>
+
+<script src="assets/vendor/qrcode-generator.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

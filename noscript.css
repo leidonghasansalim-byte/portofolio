@@ -1,0 +1,8 @@
+/* Dimuat hanya saat JavaScript nonaktif: sembunyikan kontrol yang butuh JavaScript */
+.lang-btn, #open-cv, .quick-copy, #filters, .fab-group .top {
+  display: none !important;
+}
+
+/* Tanpa JavaScript: semua panel "Tentang saya" tampil, tab disembunyikan */
+.about-tabs { display: none !important; }
+.about-panel:not(.on) { display: block !important; }

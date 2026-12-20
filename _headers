@@ -1,0 +1,10 @@
+# Header keamanan untuk Netlify (file ini otomatis dibaca Netlify; di hosting lain diabaikan)
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src 'self' https://freshmart-1.netlify.app https://looknovel.netlify.app https://troisco.netlify.app; connect-src 'none'; object-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
